@@ -1,0 +1,77 @@
+/* Agent card status transitions */
+.agent-card {
+  transition: border-color 0.3s, box-shadow 0.3s;
+}
+
+.agent-card.running {
+  border-color: #4c6ef5;
+  box-shadow: 0 0 20px rgba(76, 110, 245, 0.15);
+}
+
+.agent-card.done {
+  border-color: #37b24d;
+}
+
+.agent-card.error {
+  border-color: #e03131;
+}
+
+.agent-card.cached {
+  border-color: #e8a317;
+  opacity: 0.75;
+}
+
+/* Spinner animation for running state */
+@keyframes spin {
+  to { transform: rotate(360deg); }
+}
+
+.agent-spinner {
+  width: 40px;
+  height: 40px;
+  border: 3px solid #374151;
+  border-top-color: #4c6ef5;
+  border-radius: 50%;
+  animation: spin 0.8s linear infinite;
+  margin: 0 auto;
+}
+
+/* Checkmark icon for done state */
+.agent-check {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  background: #37b24d;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0 auto;
+  color: white;
+  font-size: 18px;
+  font-weight: bold;
+}
+
+/* Error icon */
+.agent-error-icon {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  background: #e03131;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0 auto;
+  color: white;
+  font-size: 18px;
+  font-weight: bold;
+}
+
+/* Pulse animation for progress */
+@keyframes pulse-glow {
+  0%, 100% { box-shadow: 0 0 20px rgba(76, 110, 245, 0.15); }
+  50% { box-shadow: 0 0 30px rgba(76, 110, 245, 0.3); }
+}
+
+.agent-card.running {
+  animation: pulse-glow 2s ease-in-out infinite;
+}

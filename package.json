@@ -1,0 +1,16 @@
+{
+  "name": "landing-page-generator",
+  "version": "1.0.0",
+  "description": "AI-powered landing page generator using multi-agent orchestration",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^0.39.0",
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2",
+    "openai": "^6.42.0",
+    "pdf-parse": "^1.1.1"
+  }
+}
